@@ -1,0 +1,21 @@
+.calc{
+    width: 400px;
+    height: 600px;
+    background: black;
+    margin-left: 400px;
+}
+#screen{
+    width: 85%;
+    margin-left: 27px;
+    height: 45px;
+    margin-top: 37px;
+    pointer-events: none;
+}
+.btn{
+    width: 76px;
+    height: 70px;
+    margin-left: 15px;
+    margin-top: 32px;
+    background: floralwhite;
+    
+}
